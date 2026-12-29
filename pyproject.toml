@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "personal-secret-audit"
+version = "1.0.0"
+description = "Bounded local scanner for credential-like patterns"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+[project.scripts]
+personal-secret-audit = "personal_secret_audit.cli:main"
+[tool.setuptools]
+package-dir = {"" = "src"}
+[tool.setuptools.packages.find]
+where = ["src"]
